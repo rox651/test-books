@@ -1,0 +1,38 @@
+
+*{
+
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+body{
+  padding:30px
+}
+
+.title{
+  margin-bottom: 10px;
+}
+
+.input{
+
+  margin-bottom: 20px;
+}
+
+.books-container{
+
+  display:grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  grid-gap: 20px;
+}
+
+.book-container img{
+  width:100%;
+  max-width:100%;
+}
+
+
+.book-container{
+  max-width: 600px;
+}
